@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinity Auto Wholesale | Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">
+      <img src="assets/logo.svg" alt="Infinity Auto Wholesale logo" />
+      <div class="logo-text">
+        <span class="brand">Infinity</span>
+        <span class="sub">Admin Console</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">View website</a>
+    </nav>
+  </header>
+
+  <main style="padding-top:96px;">
+    <section class="section admin">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow">Admin console</div>
+          <h2>Manage inventory</h2>
+          <p class="muted">Add vehicles — they appear in the public site inventory immediately (same Netlify site / same domain). Data is stored in browser storage; use one browser per device or add a simple backend later.</p>
+        </div>
+      </div>
+      <div class="admin-panel">
+        <form id="vehicleForm" class="vehicle-form" novalidate>
+          <div class="form-grid">
+            <label>
+              Year
+              <input name="year" type="number" min="1950" max="2050" required>
+            </label>
+            <label>
+              Make
+              <input name="make" type="text" required>
+            </label>
+            <label>
+              Model
+              <input name="model" type="text" required>
+            </label>
+            <label>
+              Trim / Package
+              <input name="trim" type="text" placeholder="e.g., Premium Plus">
+            </label>
+            <label>
+              Price (USD)
+              <input name="price" type="number" min="0" step="500" required>
+            </label>
+            <label>
+              Mileage
+              <input name="mileage" type="number" min="0" step="100" required>
+            </label>
+            <label>
+              Exterior Color
+              <input name="color" type="text" placeholder="e.g., Glacier White">
+            </label>
+            <label>
+              Drivetrain
+              <input name="drivetrain" type="text" placeholder="AWD / RWD / FWD">
+            </label>
+            <label>
+              Transmission
+              <input name="transmission" type="text" placeholder="Automatic / Manual">
+            </label>
+            <label>
+              Fuel Type
+              <input name="fuel" type="text" placeholder="Gas / Diesel / Hybrid / EV">
+            </label>
+            <label>
+              Location
+              <input name="location" type="text" placeholder="e.g., Norfolk, VA">
+            </label>
+            <label>
+              VIN (optional)
+              <input name="vin" type="text" maxlength="17" placeholder="17 characters">
+            </label>
+          </div>
+          <label>
+            Highlights (comma separated)
+            <input name="features" type="text" placeholder="Clean Carfax, Premium Audio, Heated Seats">
+          </label>
+          <label>
+            Description
+            <textarea name="description" rows="3" placeholder="Condition, history, key options"></textarea>
+          </label>
+          <label>
+            Image URLs (one per line)
+            <textarea name="photos" rows="3" placeholder="https://example.com/photo1.jpg"></textarea>
+          </label>
+          <label>
+            Upload photos (optional)
+            <input name="photoUpload" type="file" accept="image/*" multiple>
+            <span class="muted tiny">Images are stored locally in your browser (no server upload). For shared inventory across devices, add a backend (Supabase/Firebase/Netlify function) later.</span>
+          </label>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Add vehicle</button>
+            <button class="btn ghost" type="reset">Reset</button>
+            <button class="btn ghost" type="button" id="clearSample">Clear sample data</button>
+            <div class="form-note" id="adminStatus" role="status"></div>
+          </div>
+        </form>
+        <div class="form-actions" style="margin-top:12px;">
+          <label class="muted tiny" style="flex:1;">
+            Import inventory (.json)
+            <input type="file" id="importFile" accept=".json" style="margin-top:6px;">
+          </label>
+          <button class="btn ghost" type="button" id="exportData">Export current inventory</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow">Current inventory</div>
+          <h2>Preview</h2>
+          <p class="muted">This matches what appears on the public site (reads the same storage key).</p>
+        </div>
+      </div>
+      <div id="adminInventory" class="inventory-grid"></div>
+    </section>
+  </main>
+
+  <script src="assets/common.js"></script>
+  <script src="assets/admin.js"></script>
+</body>
+</html>

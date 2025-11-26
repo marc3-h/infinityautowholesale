@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinity Auto Wholesale | Luxury & Performance Vehicles</title>
+  <meta name="description" content="Infinity Auto Wholesale - 30+ years of dealership expertise, curated luxury vehicles, and concierge-level service.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">
+      <img src="assets/logo.svg" alt="Infinity Auto Wholesale logo" />
+      <div class="logo-text">
+        <span class="brand">Infinity</span>
+        <span class="sub">Auto Wholesale</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="#inventory">Inventory</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Luxury | Performance | Peace of Mind</div>
+        <h1>Infinity Auto Wholesale</h1>
+        <p>30+ years of dealership expertise delivering transparent deals, fast paperwork, and a large, ready-to-go inventory.</p>
+        <div class="quick-links">
+          <a href="#inventory" class="chip">Inventory</a>
+          <a href="#services" class="chip">Services</a>
+          <a href="#about" class="chip">Experience</a>
+          <a href="#contact" class="chip">Visit & Contact</a>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="#inventory">Browse Inventory</a>
+          <a class="btn ghost" href="tel:7572772084">Call 757-277-2084</a>
+        </div>
+        <div class="metrics">
+          <div>
+            <div class="metric-value">30+</div>
+            <div class="metric-label">Years dealership expertise</div>
+          </div>
+          <div>
+            <div class="metric-value">4.9/5</div>
+            <div class="metric-label">Client satisfaction rating</div>
+          </div>
+          <div>
+            <div class="metric-value">50-pt</div>
+            <div class="metric-label">Inspection checklist</div>
+          </div>
+        </div>
+      </div>
+        <div class="hero-media">
+          <div class="glass card">
+            <div class="badge">Inventory status</div>
+            <h3>Inventory-ready</h3>
+          <p>Built to handle a growing list of vehicles with search, sort, and detail views.</p>
+          <div class="progress">
+            <div class="progress-fill"></div>
+          </div>
+          <div class="stat-chip">
+            <span class="dot"></span>
+            Concierge sourcing active
+          </div>
+        </div>
+        <div class="floating">
+          <div class="floating-card">
+            <div class="title">Premium Process</div>
+            <div class="desc">VIN history, cosmetic reconditioning, and nationwide delivery coordination.</div>
+          </div>
+          <div class="floating-card dark">
+            <div class="title">Financing Ready</div>
+            <div class="desc">Work with preferred lenders or bring your own - we prepare clean paperwork.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="standards">
+      <div class="section-header">
+        <div class="eyebrow">Standards</div>
+        <h2>Built like a flagship store</h2>
+        <p class="muted">Process-driven sourcing, documented inspections, and transparent pricing tailored for serious buyers.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Inspection discipline</h3>
+          <p>50-point review with history checks and reconditioning before a vehicle is listed.</p>
+        </div>
+        <div class="service-card">
+          <h3>Transparent numbers</h3>
+          <p>Clear pricing, no hidden fees, and detailed condition disclosure on every unit.</p>
+        </div>
+        <div class="service-card">
+          <h3>Concierge delivery</h3>
+          <p>Nationwide transport coordination and paperwork handled end-to-end.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="inventory">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow">Inventory</div>
+          <h2>Curated vehicles</h2>
+          <p class="muted">Search, sort, and open vehicle details. Fresh arrivals are published as soon as they are available.</p>
+        </div>
+        <div class="filters">
+          <input type="search" id="searchInput" placeholder="Search make, model, year..." aria-label="Search inventory">
+          <select id="sortSelect" aria-label="Sort inventory">
+            <option value="newest">Newest first</option>
+            <option value="priceLow">Price: Low to High</option>
+            <option value="priceHigh">Price: High to Low</option>
+            <option value="mileageLow">Mileage: Low to High</option>
+          </select>
+        </div>
+      </div>
+      <div id="inventoryGrid" class="inventory-grid empty-state">
+        <div class="empty-card">
+          <div class="badge">Live status</div>
+          <h3>Inventory arriving</h3>
+          <p>Vehicles will display here as soon as they are added to the admin portal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow">Services</div>
+          <h2>Built for serious buyers</h2>
+          <p class="muted">Transparent valuations, concierge sourcing, and fully documented vehicles.</p>
+        </div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Vehicle sourcing</h3>
+          <p>We locate specific makes, models, and trims nationwide, with full history checks.</p>
+        </div>
+        <div class="service-card">
+          <h3>Reconditioning</h3>
+          <p>Detailing, paint correction, wheel repair, and light mechanical refreshes before delivery.</p>
+        </div>
+        <div class="service-card">
+          <h3>Financing support</h3>
+          <p>Assist with lender paperwork and payoff coordination. BYO bank welcome.</p>
+        </div>
+        <div class="service-card">
+          <h3>Logistics</h3>
+          <p>Door-to-door enclosed or open transport arranged to your schedule.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split" id="about">
+      <div class="section-header">
+        <div class="eyebrow">About</div>
+        <h2>Infinity Auto Wholesale</h2>
+        <p class="muted">Over 30 years of franchise and independent dealership leadership. We pair disciplined inspections with concierge care and fast paperwork.</p>
+        <ul class="feature-list">
+          <li>30+ years of proven dealership operations and sourcing</li>
+          <li>VIN history & pre-purchase inspections on request</li>
+          <li>Transparent pricing - no surprise fees</li>
+          <li>Nationwide delivery coordination</li>
+          <li>Personal concierge throughout the process</li>
+        </ul>
+      </div>
+      <div class="contact-card">
+        <div class="badge">Get in touch</div>
+        <h3>Schedule a consultation</h3>
+        <p class="muted">Tell us what you're looking for - we will respond within one business day.</p>
+        <form id="contactForm" name="consultation" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="consultation">
+          <p class="hidden">
+            <label>Don’t fill this out: <input name="bot-field"></label>
+          </p>
+          <label>
+            Name
+            <input name="name" type="text" required placeholder="Your name">
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" required placeholder="you@example.com">
+          </label>
+          <label>
+            Desired vehicle
+            <input name="vehicle" type="text" placeholder="Make, model, trim">
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="3" placeholder="How can we help?"></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send request</button>
+          <div class="form-note" id="contactStatus" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-header">
+        <div class="eyebrow">Contact</div>
+        <h2>Visit or call</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Showroom (by appointment)</h3>
+          <p class="muted">2400 East Indian River Rd<br>Norfolk, VA 23523</p>
+          <p class="muted">Phone: 757-277-2084<br>Email: infinityautowholesale@gmail.com</p>
+          <p class="muted">Hours: Mon-Sat 10a-5p</p>
+          <div class="map-embed">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3193.6060235474642!2d-76.25363112392299!3d36.82795966613383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89babd5cfc3e7ab3%3A0xb5e599faf86c008b!2s2400%20E%20Indian%20River%20Rd%2C%20Norfolk%2C%20VA%2023523!5e0!3m2!1sen!2sus!4v1764019801317!5m2!1sen!2sus" width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>Why clients choose us</h3>
+          <ul class="feature-list">
+            <li>No hidden dealer fees - ever</li>
+            <li>Detailed photos & condition reports</li>
+            <li>Fast paperwork and delivery</li>
+            <li>Trade-in support on request</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="logo">
+      <img src="assets/logo.svg" alt="Infinity Auto Wholesale logo small" />
+      <div class="logo-text">
+        <span class="brand">Infinity</span>
+        <span class="sub">Auto Wholesale</span>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div>Concierge car buying . Transparent pricing . Nationwide delivery</div>
+      <div class="muted">(c) <span id="year"></span> Infinity Auto Wholesale. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div id="vehicleModal" class="modal" hidden>
+    <div class="modal-content">
+      <button class="close" id="closeModal" aria-label="Close details">x</button>
+      <div class="modal-body">
+        <div class="modal-gallery">
+          <div class="modal-image-frame">
+            <img id="modalImage" alt="Vehicle photo">
+          </div>
+          <div class="modal-thumbs" id="modalThumbs"></div>
+        </div>
+        <div class="modal-details">
+          <h3 id="modalTitle"></h3>
+          <p class="modal-price" id="modalPrice"></p>
+          <p class="muted" id="modalSubtitle"></p>
+          <ul class="modal-specs" id="modalSpecs"></ul>
+          <p id="modalDescription"></p>
+          <div class="modal-features" id="modalFeatures"></div>
+          <div class="finance-card">
+            <div class="eyebrow">Payment estimate</div>
+            <div class="finance-grid">
+              <label>
+                Vehicle Price
+                <input id="financePrice" type="number" min="0" step="500">
+              </label>
+              <label>
+                Down Payment
+                <input id="financeDown" type="number" min="0" step="500" value="0">
+              </label>
+              <label>
+                Term (months)
+                <input id="financeTerm" type="number" min="12" step="12" value="60">
+              </label>
+              <label>
+                APR (%)
+                <input id="financeApr" type="number" min="0" step="0.1" value="6.9">
+              </label>
+            </div>
+            <div class="finance-actions">
+              <button class="btn primary" id="calcPayment" type="button">Calculate payment</button>
+              <button class="btn ghost" id="requestQuote" type="button">Request a quote</button>
+              <button class="btn ghost" id="makeOffer" type="button">Make an offer</button>
+              <a class="btn ghost" id="callDealer" href="tel:7572772084">Call 757-277-2084</a>
+            </div>
+            <div id="calcResult" class="calc-result muted"></div>
+          </div>
+          <form id="quoteOfferForm" name="quote-offer" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="quote-offer-form" hidden>
+            <input type="hidden" name="form-name" value="quote-offer">
+            <p class="hidden"><label>Don’t fill this out: <input name="bot-field"></label></p>
+            <input type="hidden" name="intent" id="quoteOfferIntent" value="">
+            <input type="hidden" name="vehicle" id="quoteOfferVehicle" value="">
+            <label>
+              Name
+              <input name="name" type="text" required>
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" required>
+            </label>
+            <label>
+              Phone
+              <input name="phone" type="tel" required>
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="3" placeholder="Tell us your offer or request."></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn primary" type="submit">Send</button>
+              <button class="btn ghost" type="button" id="quoteOfferCancel">Cancel</button>
+              <div class="form-note" id="quoteOfferStatus" role="status"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/common.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
